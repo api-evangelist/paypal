@@ -92,7 +92,6 @@ Everything profiled for PayPal is published on APIs.io rather than in this repos
 - [PayPal Setup-Tokens API](https://apis.io/apis/paypal/paypal-setup-tokens-api/) — Use the `/vault/setup-tokens` resource to create and retrieve temporary vault payment methods.
 - [PayPal Simulate-Event API](https://apis.io/apis/paypal/paypal-simulate-event-api/) — Use the `/simulate-event` resource to use a sample payload to simulate a webhook event. The events that this call generates only serve to validate the…
 - [PayPal Templates API](https://apis.io/apis/paypal/paypal-templates-api/) — Use the `/templates` resource to create, list, show details for, update, and delete invoice templates. Use the `/templates` resource when you create a…
-- [PayPal Trackers API](https://apis.io/apis/paypal/paypal-trackers-api/) — Use the `/trackers` resource to update and retrieve tracking information for PayPal orders.
 - [PayPal Trackers-Batch API](https://apis.io/apis/paypal/paypal-trackers-batch-api/) — Use the `/trackers-batch` resource to add tracking information for multiple PayPal transactions.
 - [PayPal Transactions API](https://apis.io/apis/paypal/paypal-transactions-api/) — The Transactions API from PayPal — 2 operation(s) for transactions.
 - [PayPal Verify-Webhook-Signature API](https://apis.io/apis/paypal/paypal-verify-webhook-signature-api/) — Use the `/verify-webhook-signature` resource to verify a webhook signature.
@@ -101,24 +100,25 @@ Everything profiled for PayPal is published on APIs.io rather than in this repos
 - [PayPal Webhooks-Event-Types API](https://apis.io/apis/paypal/paypal-webhooks-event-types-api/) — Use the `/webhooks-event-types` resource to list available events to which any webhook can subscribe.
 - [PayPal Webhooks-Events API](https://apis.io/apis/paypal/paypal-webhooks-events-api/) — Use the `/webhooks-events` resource to list, show details for, and resend event notifications.
 - [PayPal Webhooks-Lookup API](https://apis.io/apis/paypal/paypal-webhooks-lookup-api/) — Use the `/webhooks-lookup` resource to create, list, show details for, and delete webhook lookups.
+- [PayPal Trackers API](https://apis.io/apis/paypal/paypal-trackers-api/) — Use the `/trackers` resource to update and retrieve tracking information for PayPal orders.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
+#### AsyncAPI (1)
 
-GraphQL schemas.
+Event-driven and webhook contracts.
 
-- [Moved to /providers/paypal/](https://apis.io/graphqls/paypal/paypal-graphql/)
+- [Paypal Webhooks](https://apis.io/asyncapis/paypal/paypal-webhooks/)
 
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Paypal Agentic Access](https://apis.io/agentic-access/paypal/paypal-agentic-access/)
+- [PayPal Agentic Access](https://apis.io/agentic-access/paypal/paypal-agentic-access/)
 
-#### JSON Schema (576)
+#### JSON Schema (645)
 
 The data models the API reads and writes.
 
@@ -142,18 +142,24 @@ The data models the API reads and writes.
 - [Acknowledge Return Item Response Options](https://apis.io/schemas/paypal/paypal-acknowledge-return-item-response-options/)
 - [Allowed Acknowledgement Type](https://apis.io/schemas/paypal/paypal-acknowledgement-type/)
 - [Evidence Extensions](https://apis.io/schemas/paypal/paypal-action-info/)
+- [ActivateMerchantResponse](https://apis.io/schemas/paypal/paypal-activate-merchant-response/)
 - [Transaction Date and Time Stamps](https://apis.io/schemas/paypal/paypal-activity-timestamps/)
 - [Simple Postal Address (Coarse-Grained)](https://apis.io/schemas/paypal/paypal-address/)
 - [address_entity](https://apis.io/schemas/paypal/paypal-address-entity/)
 - [Portable Postal Address (Medium-Grained)](https://apis.io/schemas/paypal/paypal-address-portable/)
-- [Portable Postal Address (Medium-Grained)](https://apis.io/schemas/paypal/paypal-address-portable-2/)
-- …and 551 more published on APIs.io
+- …and 620 more published on APIs.io
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
-- [Paypal Structure](https://apis.io/json-structure/paypal/paypal-structure/)
+- [PayPal Structure](https://apis.io/json-structure/paypal/paypal-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Paypal Context](https://apis.io/jsonld/paypal/paypal-context/)
 
 #### Vocabulary (1)
 
@@ -165,31 +171,31 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Paypal Authorizationscapture Example](https://apis.io/examples/paypal/paypal-authorizationscapture-example/)
-- [Paypal Authorizationsreauthorize Example](https://apis.io/examples/paypal/paypal-authorizationsreauthorize-example/)
-- [Paypal Capturesrefund Example](https://apis.io/examples/paypal/paypal-capturesrefund-example/)
-- [Paypal Customerpayment Tokensget Example](https://apis.io/examples/paypal/paypal-customerpayment-tokensget-example/)
-- [Paypal Disputesaccept Offer Example](https://apis.io/examples/paypal/paypal-disputesaccept-offer-example/)
-- [Paypal Disputesadjudicate Example](https://apis.io/examples/paypal/paypal-disputesadjudicate-example/)
-- [Paypal Disputesdeny Offer Example](https://apis.io/examples/paypal/paypal-disputesdeny-offer-example/)
-- [Paypal Disputesescalate Example](https://apis.io/examples/paypal/paypal-disputesescalate-example/)
-- [Paypal Disputesmake Offer Example](https://apis.io/examples/paypal/paypal-disputesmake-offer-example/)
-- [Paypal Disputesrequire Evidence Example](https://apis.io/examples/paypal/paypal-disputesrequire-evidence-example/)
-- [Paypal Ordersconfirm Example](https://apis.io/examples/paypal/paypal-ordersconfirm-example/)
-- [Paypal Orderscreate Example](https://apis.io/examples/paypal/paypal-orderscreate-example/)
-- [Paypal Orderstrackerspatch Example](https://apis.io/examples/paypal/paypal-orderstrackerspatch-example/)
-- [Paypal Partner Referralsread Example](https://apis.io/examples/paypal/paypal-partner-referralsread-example/)
-- [Paypal Payment Tokenscreate Example](https://apis.io/examples/paypal/paypal-payment-tokenscreate-example/)
-- [Paypal Payoutspost Example](https://apis.io/examples/paypal/paypal-payoutspost-example/)
-- [Paypal Planscreate Example](https://apis.io/examples/paypal/paypal-planscreate-example/)
-- [Paypal Plansupdate Pricing Schemes Example](https://apis.io/examples/paypal/paypal-plansupdate-pricing-schemes-example/)
-- [Paypal Productscreate Example](https://apis.io/examples/paypal/paypal-productscreate-example/)
-- [Paypal Productspatch Example](https://apis.io/examples/paypal/paypal-productspatch-example/)
-- [Paypal Setup Tokenscreate Example](https://apis.io/examples/paypal/paypal-setup-tokenscreate-example/)
-- [Paypal Simulate Eventpost Example](https://apis.io/examples/paypal/paypal-simulate-eventpost-example/)
-- [Paypal Subscriptionsactivate Example](https://apis.io/examples/paypal/paypal-subscriptionsactivate-example/)
-- [Paypal Subscriptionscancel Example](https://apis.io/examples/paypal/paypal-subscriptionscancel-example/)
-- [Paypal Subscriptionscapture Example](https://apis.io/examples/paypal/paypal-subscriptionscapture-example/)
+- [PayPal Authorizationscapture Example](https://apis.io/examples/paypal/paypal-authorizationscapture-example/)
+- [PayPal Authorizationsreauthorize Example](https://apis.io/examples/paypal/paypal-authorizationsreauthorize-example/)
+- [PayPal Capturesrefund Example](https://apis.io/examples/paypal/paypal-capturesrefund-example/)
+- [PayPal Customerpayment Tokensget Example](https://apis.io/examples/paypal/paypal-customerpayment-tokensget-example/)
+- [PayPal Disputesaccept Offer Example](https://apis.io/examples/paypal/paypal-disputesaccept-offer-example/)
+- [PayPal Disputesadjudicate Example](https://apis.io/examples/paypal/paypal-disputesadjudicate-example/)
+- [PayPal Disputesdeny Offer Example](https://apis.io/examples/paypal/paypal-disputesdeny-offer-example/)
+- [PayPal Disputesescalate Example](https://apis.io/examples/paypal/paypal-disputesescalate-example/)
+- [PayPal Disputesmake Offer Example](https://apis.io/examples/paypal/paypal-disputesmake-offer-example/)
+- [PayPal Disputesrequire Evidence Example](https://apis.io/examples/paypal/paypal-disputesrequire-evidence-example/)
+- [PayPal Ordersconfirm Example](https://apis.io/examples/paypal/paypal-ordersconfirm-example/)
+- [PayPal Orderscreate Example](https://apis.io/examples/paypal/paypal-orderscreate-example/)
+- [PayPal Orderstrackerspatch Example](https://apis.io/examples/paypal/paypal-orderstrackerspatch-example/)
+- [PayPal Partner Referralsread Example](https://apis.io/examples/paypal/paypal-partner-referralsread-example/)
+- [PayPal Payment Tokenscreate Example](https://apis.io/examples/paypal/paypal-payment-tokenscreate-example/)
+- [PayPal Payoutspost Example](https://apis.io/examples/paypal/paypal-payoutspost-example/)
+- [PayPal Planscreate Example](https://apis.io/examples/paypal/paypal-planscreate-example/)
+- [PayPal Plansupdate Pricing Schemes Example](https://apis.io/examples/paypal/paypal-plansupdate-pricing-schemes-example/)
+- [PayPal Productscreate Example](https://apis.io/examples/paypal/paypal-productscreate-example/)
+- [PayPal Productspatch Example](https://apis.io/examples/paypal/paypal-productspatch-example/)
+- [PayPal Setup Tokenscreate Example](https://apis.io/examples/paypal/paypal-setup-tokenscreate-example/)
+- [PayPal Simulate Eventpost Example](https://apis.io/examples/paypal/paypal-simulate-eventpost-example/)
+- [PayPal Subscriptionsactivate Example](https://apis.io/examples/paypal/paypal-subscriptionsactivate-example/)
+- [PayPal Subscriptionscancel Example](https://apis.io/examples/paypal/paypal-subscriptionscancel-example/)
+- [PayPal Subscriptionscapture Example](https://apis.io/examples/paypal/paypal-subscriptionscapture-example/)
 - …and 6 more published on APIs.io
 
 #### Collections (74)
@@ -223,6 +229,37 @@ Postman and Open Collection request collections.
 - [Paypal Subscriptions Authorizations Simulate-Event API](https://apis.io/collections/paypal/open-paypal-simulate-event-api/)
 - …and 49 more published on APIs.io
 
+#### Overlays (28)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [PayPal Authorizations Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-authorizations-api-phrasing-overlay/)
+- [PayPal Balances Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-balances-api-phrasing-overlay/)
+- [PayPal Billing Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-billing-api-phrasing-overlay/)
+- [PayPal Captures Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-captures-api-phrasing-overlay/)
+- [PayPal Disputes Actions Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-disputes-actions-api-phrasing-overlay/)
+- [PayPal Disputes Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-disputes-api-phrasing-overlay/)
+- [PayPal Invoices Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-invoices-api-phrasing-overlay/)
+- [PayPal Orders Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-orders-api-phrasing-overlay/)
+- [PayPal Partner Referrals Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-partner-referrals-api-phrasing-overlay/)
+- [PayPal Payment Tokens Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-payment-tokens-api-phrasing-overlay/)
+- [PayPal Payouts Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-payouts-api-phrasing-overlay/)
+- [PayPal Payouts Item Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-payouts-item-api-phrasing-overlay/)
+- [PayPal Products Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-products-api-phrasing-overlay/)
+- [PayPal Refunds Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-refunds-api-phrasing-overlay/)
+- [PayPal Search Invoices Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-search-invoices-api-phrasing-overlay/)
+- [PayPal Setup Tokens Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-setup-tokens-api-phrasing-overlay/)
+- [PayPal Simulate Event Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-simulate-event-api-phrasing-overlay/)
+- [PayPal Templates Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-templates-api-phrasing-overlay/)
+- [PayPal Trackers Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-trackers-api-phrasing-overlay/)
+- [PayPal Trackers Batch Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-trackers-batch-api-phrasing-overlay/)
+- [PayPal Transactions Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-transactions-api-phrasing-overlay/)
+- [PayPal Verify Webhook Signature Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-verify-webhook-signature-api-phrasing-overlay/)
+- [PayPal Web Profiles Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-web-profiles-api-phrasing-overlay/)
+- [PayPal Webhooks Api Phrasing Overlay](https://apis.io/overlays/paypal/paypal-webhooks-api-phrasing-overlay/)
+- [PayPal Webhooks Event Types Api Certification Overlay](https://apis.io/overlays/paypal/paypal-webhooks-event-types-api-certification-overlay/)
+- …and 3 more published on APIs.io
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -234,35 +271,35 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Paypal Authentication](https://apis.io/security/paypal/paypal-authentication/)
-- [Paypal Domain Security](https://apis.io/security/paypal/paypal-domain-security/)
-- [Paypal Trust Center](https://apis.io/security/paypal/paypal-trust-center/)
-- [Paypal Vulnerability Disclosure](https://apis.io/security/paypal/paypal-vulnerability-disclosure/)
+- [PayPal Authentication](https://apis.io/security/paypal/paypal-authentication/)
+- [PayPal Domain Security](https://apis.io/security/paypal/paypal-domain-security/)
+- [PayPal Trust Center](https://apis.io/security/paypal/paypal-trust-center/)
+- [PayPal Vulnerability Disclosure](https://apis.io/security/paypal/paypal-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Paypal Scopes](https://apis.io/scopes/paypal/paypal-scopes/)
+- [PayPal Scopes](https://apis.io/scopes/paypal/paypal-scopes/)
 
 #### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Paypal Plans Pricing](https://apis.io/plans/paypal/paypal-plans-pricing/)
-- [Paypal Price Estimates](https://apis.io/plans/paypal/paypal-price-estimates/)
+- [PayPal Plans Pricing](https://apis.io/plans/paypal/paypal-plans-pricing/)
+- [PayPal Price Estimates](https://apis.io/plans/paypal/paypal-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Paypal Rate Limits](https://apis.io/rate-limits/paypal/paypal-rate-limits/)
+- [PayPal Rate Limits](https://apis.io/rate-limits/paypal/paypal-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Paypal Finops](https://apis.io/finops/paypal/paypal-finops/)
+- [PayPal Finops](https://apis.io/finops/paypal/paypal-finops/)
 
 ## Where to find this API
 
@@ -272,6 +309,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://developer.paypal.com/api/rest/)
 - [Pricing](https://www.paypal.com/us/business/paypal-business-fees)
 - [Blog](https://newsroom.paypal-corp.com/news)
+- [Security](https://hackerone.com/paypal?view_policy=true)
+- [Compliance](https://www.paypal-trustcenter.com/)
 - [Terms of service](https://www.paypal.com/us/legalhub/useragreement-full)
 - [Privacy policy](https://www.paypal.com/us/legalhub/privacy-full)
 - [GitHub](https://github.com/paypal)
@@ -279,44 +318,49 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 51.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 57.5** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 69.6 |
-| Contract quality | 52.2 |
-| Contract governance | 6.1 |
-| Operational transparency | 28.9 |
-| Developer ergonomics | 51.2 |
-| Access clarity | 71.1 |
+| Discoverability | 71.7 |
+| Contract quality | 72.3 |
+| Contract governance | 16.7 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 53.6 |
+| Access clarity | 63.8 |
 
-**Agent readiness 37.1** — agent-ready
+**Agent readiness 53.7** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | verified |
-| MCP Server | — |
-| Auth Clarity | negotiable (partial credit) |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | — |
-| Agent Skills | — |
+| Event Surface Described | verified |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 40.2** — Payments
+**Regulatory alignment 44.6** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/paypal/](https://apis.io/providers/paypal/).
 
